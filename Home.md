@@ -6,6 +6,6 @@ O arquivo de configuração para conexão com o banco de dados se encontra na pa
 
 Com o sistema rodando, para entrar como administrador, digite o email admin@admin.com e a senha admin
 
-Sistema desenvolvido usando:
-PHP 5.3.19
-MySQL 5.5.28
+Sistema desenvolvido usando:  
+PHP 5.3.19  
+MySQL 5.5.28  
